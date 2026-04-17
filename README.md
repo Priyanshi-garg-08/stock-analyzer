@@ -1,2 +1,18 @@
 # stock-analyzer
-AI-based Stock Analyzer using Python, yFinance, and Pandas. It fetches financial data, calculates key ratios (PE, ROE, Debt), generates Buy/Hold/Sell recommendations, exports Excel reports, and visualizes stock trends.
+# AI Stock Fundamental Analyzer
+
+## Features
+- Fetch stock data using yFinance
+- Calculate PE, ROE, Debt ratio
+- Buy/Hold/Sell prediction
+- Excel report generation
+- Stock price visualization
+
+## Tech Stack
+- Python
+- Pandas
+- Matplotlib
+
+## How to Run
+pip install -r requirements.txt
+python main.py
